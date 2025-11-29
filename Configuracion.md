@@ -28,3 +28,10 @@ Requerimientos:
 * Crear la base de datos: CREATE DATABASE inventario_nadro;
 * Crear usuario para la aplicación: CREATE USER 'inventario_user'@'localhost' IDENTIFIED BY 'password123'; GRANT ALL PRIVILEGES ON inventario_nadro.* TO 'inventario_user'@'localhost';
 * Actualizar credenciales en application.properties.
+### Configuración de Dependencias (pom.xml)
+El proyecto utiliza Maven, por lo que los módulos y librerías se definen en:
+* pom.xml
+### Configuración del Servidor de Aplicación
+El sistema usa Tomcat embebido, no requiere instalación externa.
+* Puerto por defecto: 8080
+* Puerto configurable desde application.properties: server.port=8080
